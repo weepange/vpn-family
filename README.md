@@ -26,6 +26,7 @@
 - **Happ** (для Windows, macOS, Android `.apk`; для iPhone — из App Store по названию **Happ - Proxy Utility**)
 - **AmneziaVPN** (для Windows `.exe`, macOS `.dmg`, Android `.apk`, Linux `.run`)
 - **focsq** (для Windows и Linux — экстренный VPN при белых списках)
+- **vk-turn-proxy-ios** (для iPhone / iPad — экстренный VPN при белых списках): [Установить через TestFlight](https://testflight.apple.com/join/ANm6cmDv) *(сначала поставьте приложение TestFlight из App Store, затем перейдите по ссылке)*
 - **CSQTT** (Android `.apk` при белых списках — выкладывается отдельно или передаётся лично)
 
 ### Списки исключений для AmneziaVPN (чтобы российские сайты и банки работали напрямую)
